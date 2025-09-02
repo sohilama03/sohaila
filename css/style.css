@@ -1,0 +1,126 @@
+body
+{
+    
+    background-image: url("../img/Kal.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Brush Script MT', cursive ;
+    direction:rtl;
+}
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.container
+{
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+ul
+{   list-style: none;
+    margin: 0;
+    padding: 0;
+    direction: ltr;
+    
+}
+header
+{ 
+    padding: 0;
+    margin: 0;
+    color: wheat;
+    padding-top: 0.02%;
+    min-height: 1%;
+    
+}
+header a
+{
+    padding: 0;
+    margin: 0;
+    color: wheat;
+    text-decoration:none ;
+    font-size: 150%;
+    
+}
+a:hover {
+  text-decoration: underline wavy wheat;
+  
+
+}
+header li
+{
+display:inline;
+margin-left: 15%;
+padding: 12 45% 12 45%;
+}
+.profile {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 50px;
+}
+
+.my-img {
+  width: 500px;
+  height: 500px;
+}
+
+.info {
+  
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  direction: ltr;
+}
+
+/* اسمك يفضل بالستايل اللي اخترتيه */
+.glow-name {
+  
+  color: rgb(241, 116, 235);
+  text-shadow: 
+    0 0 3px rgb(97, 84, 97), 
+    0 0 6px rgb(240, 156, 240);
+    margin-bottom: 20px;
+  font-size: 3vw; /* حجم خاص بالاسم */
+  position: relative;   /* علشان نقدر نحرّكها */
+  top: -45px;           /* -15 يطلعها لفوق (عدّلي الرقم حسب ما يعجبك) */
+  left: 20px;   
+}
+
+/* حجم مخصص لكل جملة */
+.line0{
+color: wheat;
+font-size: 5vw;
+ 
+}
+.line1{
+  
+  color: wheat;
+  font-size: 2.66vw;
+  
+}
+.line2{
+  font-size: 0.12;
+  color: white;
+  position: relative;   /* علشان نقدر نحرّكها */
+  top: -45px;           /* -15 يطلعها لفوق (عدّلي الرقم حسب ما يعجبك) */
+  left: 20px; 
+}
+
+footer {
+  position: fixed;     /* يثبّت الفوتر */
+  bottom: 0;           /* يلزقه في أسفل الشاشة */
+  left: 0;
+  width: 100%;         /* يمتد على عرض الصفحة */
+  text-align: center;
+  background: rgba(0, 0, 0, 0.082); /* خلفية بسيطة */
+  color: wheat;
+  padding: 10px 0;
+}
+
+
